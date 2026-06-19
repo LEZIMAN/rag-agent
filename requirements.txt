@@ -1,0 +1,9 @@
+# —— 必装 ——
+openai>=1.0.0          # 调 DeepSeek(生成)+ GLM embedding-3(OpenAI 兼容接口)
+python-dotenv          # 读 .env
+chromadb               # 本地向量库
+
+# —— 可选:本地 embedding 后端 ——
+# 只用 GLM Embedding-3(API)可不装此项。
+# 本地后端会拉 torch,体积大(几百 MB);若要用 EMBEDDING_BACKEND=local,取消下行注释:
+# sentence-transformers

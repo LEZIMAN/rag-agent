@@ -1,0 +1,13 @@
+# 密钥(绝不提交!)
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Chroma 向量库(本地数据,不提交;随时可用 build_index.py 重建)
+chroma_db/
+
+# 系统
+.DS_Store
